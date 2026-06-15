@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivek Engineering | Industrial Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+        
+        .bg-grid {
+            background-image: radial-gradient(circle, #e5e7eb 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .hover-shine:hover {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 overflow-x-hidden">
+
+    <nav class="bg-white/80 backdrop-blur-lg shadow-sm sticky top-0 z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-blue-700 rounded-lg flex items-center justify-center mr-3">
+                        <span class="text-white font-bold text-xl">V</span>
+                    </div>
+                    <span class="text-2xl font-extrabold tracking-tight">VIVEK<span class="text-blue-700">ENG</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-gray-700">
+                    <a href="#home" class="hover:text-blue-700 transition">Home</a>
+                    <a href="#about" class="hover:text-blue-700 transition">About</a>
+                    <a href="#services" class="hover:text-blue-700 transition">Services</a>
+                    <a href="#projects" class="hover:text-blue-700 transition">Projects</a>
+                </div>
+                <a href="#contact" class="bg-blue-600 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-500/30">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="relative bg-gray-900 text-white pt-32 pb-40 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-600/30 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-1/2 w-full h-1/2 bg-gradient-to-t from-blue-900/20 to-transparent"></div>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
+            <div class="animate-fade-in-up text-center md:text-left max-w-3xl">
+                <span class="text-blue-400 font-bold tracking-widest uppercase mb-4 block">Precision Engineering Experts</span>
+                <h1 class="text-6xl md:text-8xl font-extrabold mb-8 leading-none">Building the <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Industrial Future</span></h1>
+                <p class="text-xl text-gray-400 mb-10">From large-scale steel fabrication to precision piping, we provide end-to-end industrial solutions.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#services" class="bg-blue-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-700 transition shadow-xl shadow-blue-600/20">Explore Services</a>
+                    <a href="#projects" class="bg-white/10 backdrop-blur-md text-white px-8 py-4 rounded-xl font-bold hover:bg-white/20 transition border border-white/20">View Projects</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-12 bg-white -mt-10 relative z-20 mx-4 sm:mx-10 rounded-2xl shadow-xl">
+    <section class="py-12 bg-white -mt-20 relative z-20 mx-4 sm:mx-10 rounded-3xl shadow-2xl border border-gray-100 overflow-hidden">
+        <div class="absolute inset-0 bg-grid opacity-20"></div>
+        <div class="relative max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 px-8">
+            <div class="text-center">
+                <div class="text-5xl font-extrabold text-blue-700" data-target="15">0+</div>
+                <div class="text-gray-500 mt-2 font-medium uppercase tracking-wider text-xs">Years Experience</div>
+            </div>
+            <div class="text-center border-l border-gray-100">
+                <div class="text-5xl font-extrabold text-blue-700" data-target="500">0+</div>
+                <div class="text-gray-500 mt-2 font-medium uppercase tracking-wider text-xs">Projects Done</div>
+            </div>
+            <div class="text-center border-l border-gray-100">
+                <div class="text-5xl font-extrabold text-blue-700" data-target="250">0+</div>
+                <div class="text-gray-500 mt-2 font-medium uppercase tracking-wider text-xs">Happy Clients</div>
+            </div>
+            <div class="text-center border-l border-gray-100">
+                <div class="text-5xl font-extrabold text-blue-700" data-target="50">0+</div>
+                <div class="text-gray-500 mt-2 font-medium uppercase tracking-wider text-xs">Engineers</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-32 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-20">
+            <h2 class="text-blue-600 font-bold mb-4">Our Services</h2>
+            <h3 class="text-5xl font-extrabold text-gray-900">Industrial Solutions <br> Tailored for You</h3>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="hover-shine bg-white p-8 rounded-3xl border border-gray-200 shadow-sm transition duration-300 hover:border-blue-200">
+                <div class="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center text-white text-2xl mb-8">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.707.353a4 4 0 01-5.335-3.636l-.004-.805a2 2 0 00-.547-1.022l-1.022-1.022a2 2 0 00-1.414-.586h-.828a2 2 0 00-2 2v.828a2 2 0 00.586 1.414l1.022 1.022a2 2 0 00.547 1.022l.477 2.387a6 6 0 00.517 3.86l.353.707a4 4 0 01-3.636 5.335l-.805.004a2 2 0 00-1.022.547l-1.022 1.022a2 2 0 00-.586 1.414v.828a2 2 0 002 2h.828a2 2 0 001.414-.586l1.022-1.022a2 2 0 00.547-1.022l2.387-.477a6 6 0 003.86.517l.707.353a4 4 0 015.335-3.636l.805-.004a2 2 0 001.022-.547l1.022-1.022a2 2 0 00.586-1.414v-.828a2 2 0 00-2-2z"></path></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Precision Fabrication</h3>
+                <p class="text-gray-600">High-grade fabrication for pressure vessels and structural steel with certified welding standards.</p>
+            </div>
+            <div class="hover-shine bg-white p-8 rounded-3xl border border-gray-200 shadow-sm transition duration-300 hover:border-blue-200">
+                <div class="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center text-white text-2xl mb-8">
+                     <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Piping & Erection</h3>
+                <p class="text-gray-600">Expert industrial piping construction for chemical and pharmaceutical plants, ensuring safety compliance.</p>
+            </div>
+            <div class="hover-shine bg-white p-8 rounded-3xl border border-gray-200 shadow-sm transition duration-300 hover:border-blue-200">
+                <div class="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center text-white text-2xl mb-8">
+                     <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Site Maintenance</h3>
+                <p class="text-gray-600">Comprehensive on-site specialized maintenance and workforce support to keep your operations running.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-sm font-bold text-blue-600 tracking-widest uppercase mb-2">Capabilities</h2>
+            <h3 class="text-4xl font-extrabold text-gray-900">Industrial Excellence</h3>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="hover-card bg-white p-8 rounded-2xl border border-gray-100 shadow-lg">
+                <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-3xl mb-6">⚙️</div>
+                <h3 class="text-xl font-bold mb-3">Precision Fabrication</h3>
+                <p class="text-gray-600 leading-relaxed">High-grade fabrication for pressure vessels and structural steel with certified welding standards.</p>
+            </div>
+            <div class="hover-card bg-white p-8 rounded-2xl border border-gray-100 shadow-lg">
+                <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-3xl mb-6">🏗️</div>
+                <h3 class="text-xl font-bold mb-3">Piping & Erection</h3>
+                <p class="text-gray-600 leading-relaxed">Expert industrial piping construction for chemical and pharmaceutical plants, ensuring safety compliance.</p>
+            </div>
+            <div class="hover-card bg-white p-8 rounded-2xl border border-gray-100 shadow-lg">
+                <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-3xl mb-6">👥</div>
+                <h3 class="text-xl font-bold mb-3">Site Maintenance</h3>
+                <p class="text-gray-600 leading-relaxed">Comprehensive on-site specialized maintenance and workforce support to keep your operations running.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-sm font-bold text-blue-400 tracking-widest uppercase mb-2">Our Work</h2>
+                    <h3 class="text-4xl font-extrabold">Recent Successes</h3>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <div class="group relative overflow-hidden rounded-2xl cursor-pointer">
+                    <img src="https://placehold.co/600x400/1e293b/ffffff?text=Project+1" alt="Project" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent opacity-80 flex flex-col justify-end p-6">
+                        <span class="text-blue-400 text-sm font-bold">FABRICATION</span>
+                        <h4 class="text-xl font-bold">Oil & Gas Refinery Unit</h4>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="group relative overflow-hidden rounded-2xl cursor-pointer">
+                    <img src="https://placehold.co/600x400/1e293b/ffffff?text=Project+2" alt="Project" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent opacity-80 flex flex-col justify-end p-6">
+                        <span class="text-blue-400 text-sm font-bold">PIPING</span>
+                        <h4 class="text-xl font-bold">Chemical Pipeline Network</h4>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="group relative overflow-hidden rounded-2xl cursor-pointer">
+                    <img src="https://placehold.co/600x400/1e293b/ffffff?text=Project+3" alt="Project" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent opacity-80 flex flex-col justify-end p-6">
+                        <span class="text-blue-400 text-sm font-bold">ERECTION</span>
+                        <h4 class="text-xl font-bold">Industrial Shed Erection</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-extrabold mb-8">Ready to start your next project?</h2>
+            <p class="text-gray-600 mb-10">We are ready to discuss your requirements. Contact our expert team for a consultation today.</p>
+            <div class="inline-flex flex-col sm:flex-row gap-6">
+                <a href="tel:+918055422698" class="bg-blue-700 text-white px-8 py-4 rounded-xl font-bold flex items-center space-x-2">
+                    <span>📞</span> <span>+91-8055422698</span>
+                </a>
+                <a href="mailto:contact@vivekeng.com" class="bg-gray-100 text-gray-900 px-8 py-4 rounded-xl font-bold flex items-center space-x-2">
+                    <span>✉️</span> <span>contact@vivekeng.com</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-950 py-12 text-center text-gray-500 text-sm">
+        <p>&copy; 2026 Vivek Engineering. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const counters = document.querySelectorAll('[data-target]');
+        const observerOptions = { threshold: 0.5 };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    const target = +counter.getAttribute('data-target');
+                    const update = () => {
+                        const current = +counter.innerText.replace('+', '');
+                        const increment = target / 100;
+                        if (current < target) {
+                            counter.innerText = Math.ceil(current + increment) + '+';
+                            setTimeout(update, 20);
+                        } else {
+                            counter.innerText = target + '+';
+                        }
+                    };
+                    update();
+                    observer.unobserve(counter);
+                }
+            });
+        }, observerOptions);
+
+        counters.forEach(c => observer.observe(c));
+    </script>
+</body>
+</html>
